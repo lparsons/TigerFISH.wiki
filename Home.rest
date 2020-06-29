@@ -19,7 +19,7 @@ facilitate the wider use of FISH and will be further improved by the
 community.
 
 The MatLab source code is available on Bitbucket at:
-https://bitbucket.org/lance_parsons/tigerfish
+https://github.com/lparsons/TigerFISH
 
 **Authors**
 
